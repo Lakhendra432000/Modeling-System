@@ -34,6 +34,6 @@ public class ModelController {
     public String deleteModelById(@PathVariable("id") Integer id){
         modelService.deleteModel(id);
 
-        return "Model has been delete successfully";
+        return "Model has been delete successfully!!";
     }
 }
